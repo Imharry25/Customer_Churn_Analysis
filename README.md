@@ -1,8 +1,6 @@
 # Customer_Churn_Analysis
 Customer churn in banking by analyzing demographic and financial attributes, determine high-risk segments, relationship between customer characteristics (e.g., age, credit score, balance), recommendations to reduce churn using Python EDA, SQL &amp; Excel
 
-# Bank Customer Churn Analysis 📊
-
 ## 🌟 Overview  
 This project analyzes a dataset of **10,000 European bank customers** to understand customer churn patterns and provide data-driven retention strategies.  
 
